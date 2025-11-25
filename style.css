@@ -1,0 +1,48 @@
+/* Estilos básicos para tu página */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f6ef;
+  color: #333;
+}
+
+header {
+  background-color: #d8b892;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  color: white;
+}
+
+nav {
+  background-color: #c49a6c;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 20px;
+}
+
+footer {
+  background-color: #d8b892;
+  text-align: center;
+  padding: 10px;
+  color: white;
+}
